@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class votingcheck {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
+       Scanner input = new Scanner(System.in);
         // a. Define an array of 10 integer elements
         int[] ages = new int[10];
 
